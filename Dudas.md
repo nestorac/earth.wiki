@@ -1,0 +1,1 @@
+¿Es mejor crear la escena del Globo a mano o mediante código generar los hexágonos en sus posiciones y tamaño correctos?

@@ -4,3 +4,8 @@ Objetivos para el 11 de agosto:
 * Qué queremos lograr en el juego
   * Definir la célula sus tipos (tierra, nieve y agua) y sus funciones (cambiar estado). Máquina de estados.
   * Hacer click para cambiar de estado.
+
+Objetivos para el 3 de agosto:
+
+* Generar un triángulo en Godot, como un objeto tipo Mesh (HECHO)
+* Generar un hexágono en Godot, como un objeto tipo Mesh

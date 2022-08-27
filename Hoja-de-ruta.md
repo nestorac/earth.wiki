@@ -13,3 +13,7 @@ Objetivos para el 3 de agosto:
 * Transformar los cuadrados en un cilindro.
 * Volvemos a los hexágonos y pentágonos, pegar unos con otros teniendo en cuenta los adyacentes, formar un plano de hexágonos.
 * Transformar los hexágonos y pentágonos en una esfera.
+
+Objetivos a más largo plazo:
+
+* Generar una esfera básica y subdividir a voluntad.

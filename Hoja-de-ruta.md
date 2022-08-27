@@ -9,3 +9,5 @@ Objetivos para el 3 de agosto:
 
 * Generar un triángulo en Godot, como un objeto tipo Mesh (HECHO)
 * Generar un hexágono en Godot, como un objeto tipo Mesh
+* Volvemos a los cuadrados, pegar los cuadrados unos a otros, hacer un área de cuadrados
+* Transformar los cuadrados en un cilindro.

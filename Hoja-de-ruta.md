@@ -8,12 +8,20 @@ Objetivos para el 11 de agosto:
 Objetivos para el 3 de agosto:
 
 * Generar un triángulo en Godot, como un objeto tipo Mesh (HECHO)
-* Generar un hexágono y un pentágono en Godot, como un objeto tipo Mesh
-* Volvemos a los cuadrados, pegar los cuadrados unos a otros, hacer un área de cuadrados
-* Transformar los cuadrados en un cilindro.
-* Volvemos a los hexágonos y pentágonos, pegar unos con otros teniendo en cuenta los adyacentes, formar un plano de hexágonos.
-* Transformar los hexágonos y pentágonos en una esfera.
+* Generar un hexágono (HECHO) y un pentágono en Godot, como un objeto tipo Mesh.
+
+Objetivos para el 10 de agosto:
+
+* Hacer que el hexágono sea equilátero.
+* Volvemos a los cuadrados, pegar los cuadrados unos a otros, hacer un área de cuadrados.
+
+Objetivos a medio plazo:
+
+* Generar un cilindro de cuadrados.
 
 Objetivos a más largo plazo:
 
+* Volvemos a los hexágonos y pentágonos, pegar unos con otros teniendo en cuenta los adyacentes, formar un plano de hexágonos.
+* Transformar los hexágonos y pentágonos en una esfera.
 * Generar una esfera básica y subdividir a voluntad.
+* Generar una esfera de Goldberg con hexágonos y pentágonos.

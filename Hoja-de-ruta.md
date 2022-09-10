@@ -10,10 +10,15 @@ Objetivos para el 3 de agosto:
 * Generar un triángulo en Godot, como un objeto tipo Mesh (HECHO)
 * Generar un hexágono (HECHO) y un pentágono en Godot, como un objeto tipo Mesh.
 
-Objetivos para el 10 de agosto:
+Objetivos para el 10 de septiembre:
 
 * Hacer que el hexágono sea equilátero.
 * Volvemos a los cuadrados, pegar los cuadrados unos a otros, hacer un área de cuadrados.
+
+Objetivos para el 17 de septiembre:
+
+* Empezar a implementar unas propiedades básicas para cada cuadrado.
+* Enlazar cada cuadrado con sus cuatro adyacentes.
 
 Objetivos a medio plazo:
 

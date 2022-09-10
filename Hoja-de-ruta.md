@@ -18,7 +18,7 @@ Objetivos para el 10 de septiembre:
 Objetivos para el 17 de septiembre:
 
 * Empezar a implementar unas propiedades básicas para cada cuadrado.
- * Terreno: agua, tierra, hielo, césped, con sus respectivos colores.
+  * Terreno: agua, tierra, hielo, césped, con sus respectivos colores.
 * Enlazar cada cuadrado con sus cuatro adyacentes.
 
 Objetivos a medio plazo:

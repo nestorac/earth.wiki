@@ -22,6 +22,13 @@ Objetivos para el 17 de septiembre:
   * La mitad, agua, la mitad, césped.
 * Enlazar cada cuadrado con sus cuatro adyacentes.
 
+Objetivos para el 24 de septiembre:
+
+* Programar una función que avance un paso el tablero.
+  * Cambiar el tipo de terreno según los adyacentes.
+  * Añadir complejidad.
+* Añadir un botón que avance un paso.
+
 Objetivos a medio plazo:
 
 * Generar un cilindro de cuadrados.

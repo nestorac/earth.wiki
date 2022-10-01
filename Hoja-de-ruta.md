@@ -22,7 +22,7 @@ Objetivos para el 17 de septiembre:
   * La mitad, agua, la mitad, césped.
 * Enlazar cada cuadrado con sus cuatro adyacentes.
 
-Objetivos para el 24 de septiembre:
+Objetivos para el 1 de octubre:
 
 * Programar una función que avance un paso el tablero.
   * Cambiar el tipo de terreno según los adyacentes.

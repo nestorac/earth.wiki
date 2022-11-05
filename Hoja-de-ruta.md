@@ -38,7 +38,8 @@ Objetivos para el 12 de noviembre:
 
 Objetivos a medio plazo:
 
-* Generar un cilindro de cuadrados.
+ * Generar un cilindro de cuadrados.
+ * Diseñar las interacciones entre cuadrados.
 
 Objetivos a más largo plazo:
 

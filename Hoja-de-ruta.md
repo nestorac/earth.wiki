@@ -29,6 +29,13 @@ Objetivos para el 1 de octubre:
   * Añadir complejidad.
 * Añadir un botón que avance un paso.
 
+Objetivos para el 12 de noviembre:
+
+ * Perfeccionar el dibujado de las casillas.
+ * Establecer condiciones para que crezca césped.
+ * Establecer parámetros globales: temperatura, capa de ozono...
+ * Escribir y diseñar lo que falta.
+
 Objetivos a medio plazo:
 
 * Generar un cilindro de cuadrados.

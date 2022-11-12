@@ -35,6 +35,7 @@ Objetivos para el 12 de noviembre:
  * Establecer condiciones para que crezca césped.
  * Establecer parámetros globales: temperatura, capa de ozono...
  * Escribir y diseñar lo que falta.
+ * Añadir capas: terreno, agua, vida, temperatura, etc.
 
 Objetivos a medio plazo:
 

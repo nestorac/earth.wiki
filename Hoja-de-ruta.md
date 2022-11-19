@@ -37,6 +37,11 @@ Objetivos para el 12 de noviembre:
  * Escribir y diseñar lo que falta.
  * Añadir capas: terreno, agua, vida, temperatura, etc.
 
+Objetivos para el 26 de noviembre:
+ * Implementar temperatura por celda y media global
+ * Calcular la temperatura inicial
+ * Comenzar a iterar, avanzar los turnos cada segundo. Calcular la temperatura, niveles de agua y demás.
+
 Objetivos a medio plazo:
 
  * Generar un cilindro de cuadrados.

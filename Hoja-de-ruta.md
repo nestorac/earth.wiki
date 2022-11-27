@@ -45,6 +45,10 @@ Objetivos para el 26 de noviembre:
 
 Objetivos para el 3 de diciembre:
  * Programar un shader para colorear una barra de gradiente para los parámetros (altitud, temperatura...).
+ * Estirar y desestirar el gradiente de los parámetros según sean los extremos, de forma dinámica.
+ * Programar el hielo.
+ * Realizar cálculos de temperatura.
+ * Implementar los turnos, que avance el planeta.
 
 Objetivos a medio plazo:
 

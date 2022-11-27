@@ -43,6 +43,9 @@ Objetivos para el 26 de noviembre:
  * Comenzar a iterar, avanzar los turnos cada segundo. Calcular la temperatura, niveles de agua y demás.
  * Corregir los nueve fallos amarillos.
 
+Objetivos para el 3 de diciembre:
+ * Programar un shader para colorear una barra de gradiente para los parámetros (altitud, temperatura...).
+
 Objetivos a medio plazo:
 
  * Generar un cilindro de cuadrados.

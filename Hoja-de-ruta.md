@@ -41,6 +41,7 @@ Objetivos para el 26 de noviembre:
  * Implementar temperatura por celda y media global
  * Calcular la temperatura inicial
  * Comenzar a iterar, avanzar los turnos cada segundo. Calcular la temperatura, niveles de agua y demás.
+ * Corregir los nueve fallos amarillos.
 
 Objetivos a medio plazo:
 

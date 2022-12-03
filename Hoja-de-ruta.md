@@ -50,6 +50,11 @@ Objetivos para el 3 de diciembre:
  * Realizar cálculos de temperatura.
  * Implementar los turnos, que avance el planeta.
 
+Objetivos para el 10 de diciembre:
+ * Acomodar temperaturas realistas.
+ * Mostrar correctamente las temperaturas con sus colores, dependiendo de cuál sea el máximo y cuál el mínimo (indicarlos junto al gradiente)
+ * Retocar el shader del gradiente para mostrar un gradiente de colores adecuada.
+
 Objetivos a medio plazo:
 
  * Generar un cilindro de cuadrados.

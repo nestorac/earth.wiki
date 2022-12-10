@@ -55,6 +55,11 @@ Objetivos para el 10 de diciembre:
  * Mostrar correctamente las temperaturas con sus colores, dependiendo de cuál sea el máximo y cuál el mínimo (indicarlos junto al gradiente)
  * Retocar el shader del gradiente para mostrar un gradiente de colores adecuada.
 
+Objetivos para el 17 de diciembre:
+ * Corregir completamente la escala de colores mundial de la temperatura.
+ * Extender la visualización del gradiente y corregir colores de la escala mundial de los demás indicadores.
+ * Manejar cuadrados del MultiMeshInstance con un shader (aprender con otro proyecto).
+
 Objetivos a medio plazo:
 
  * Generar un cilindro de cuadrados.

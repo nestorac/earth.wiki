@@ -58,12 +58,12 @@ Objetivos para el 10 de diciembre:
 Objetivos para el 17 de diciembre:
  * Corregir completamente la escala de colores mundial de la temperatura.
  * Extender la visualización del gradiente y corregir colores de la escala mundial de los demás indicadores.
- * Manejar cuadrados del MultiMeshInstance con un shader (aprender con otro proyecto).
+ * Investigar sobre shaders y hacer pruebas sin romper este proyecto. Tutoriales.
 
 Objetivos a medio plazo:
-
  * Generar un cilindro de cuadrados.
  * Diseñar las interacciones entre cuadrados.
+ * Manejar cuadrados del MultiMeshInstance con un shader (aprender con otro proyecto).
 
 Objetivos a más largo plazo:
 

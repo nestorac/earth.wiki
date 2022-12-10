@@ -58,7 +58,7 @@ Objetivos para el 10 de diciembre:
 Objetivos para el 17 de diciembre:
  * Corregir completamente la escala de colores mundial de la temperatura.
  * Extender la visualización del gradiente y corregir colores de la escala mundial de los demás indicadores.
- * Investigar sobre shaders y hacer pruebas sin romper este proyecto. Tutoriales.
+ * [Investigar sobre shaders](https://thebookofshaders.com/) y hacer pruebas sin romper este proyecto. Tutoriales en Youtube (Buscar _shaders godot_).
 
 Objetivos a medio plazo:
  * Generar un cilindro de cuadrados.

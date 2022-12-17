@@ -60,6 +60,9 @@ Objetivos para el 17 de diciembre:
  * Extender la visualización del gradiente y corregir colores de la escala mundial de los demás indicadores.
  * [Investigar sobre shaders](https://thebookofshaders.com/) y hacer pruebas sin romper este proyecto. Tutoriales en Youtube (Buscar _shaders godot_).
 
+Objetivos para el 24 de dicimebre:
+ * Hacer un gradiente logarítmico para la temperatura.
+
 Objetivos a medio plazo:
  * Generar un cilindro de cuadrados.
  * Diseñar las interacciones entre cuadrados.

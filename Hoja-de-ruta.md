@@ -63,6 +63,9 @@ Objetivos para el 17 de diciembre:
 Objetivos para el 24 de dicimebre:
  * Hacer un gradiente logarítmico para la temperatura.
 
+Objetivos para el 28 de enero de 2023:
+ * Escribir el código de next_day()
+
 Objetivos a medio plazo:
  * Generar un cilindro de cuadrados.
  * Diseñar las interacciones entre cuadrados.

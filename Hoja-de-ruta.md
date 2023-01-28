@@ -67,6 +67,9 @@ Objetivos para el 28 de enero de 2023:
  * Escribir el código de next_day()
  * Escribir el código del botón [Next day]
 
+Objetivos para el 4 de febrero de 2023:
+ * Avanzar con la función flow() en World: sentar las bases para lo que vendrá después. Revisar los recuadros adyacentes.
+
 Objetivos a medio plazo:
  * Generar un cilindro de cuadrados.
  * Diseñar las interacciones entre cuadrados.

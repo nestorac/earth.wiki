@@ -71,6 +71,9 @@ Objetivos para el 4 de febrero de 2023:
  * Avanzar con la función flow() en World: sentar las bases para lo que vendrá después. Revisar los recuadros adyacentes.
  * Diseñar un algoritmo eficiente para manejar el flujo de agua por el planeta.
 
+Objetivos para el 11 de febrero de 2023:
+ * Limpiar el código.
+
 Objetivos a medio plazo:
  * Generar un cilindro de cuadrados.
  * Diseñar las interacciones entre cuadrados.

@@ -74,6 +74,9 @@ Objetivos para el 4 de febrero de 2023:
 Objetivos para el 11 de febrero de 2023:
  * Limpiar el código.
 
+Objetivos para el 18 de febrero de 2023:
+ * Usar Trello para anotar el funcionamiento de una casilla y sus propiedades.
+
 Objetivos a medio plazo:
  * Generar un cilindro de cuadrados.
  * Diseñar las interacciones entre cuadrados.

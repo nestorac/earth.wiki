@@ -76,6 +76,8 @@ Objetivos para el 11 de febrero de 2023:
 
 Objetivos para el 18 de febrero de 2023:
  * Usar Trello para anotar el funcionamiento de una casilla y sus propiedades.
+ * Diseñar un plugin para Godot, con una idea por decidir en mente.
+ * Colaborar en el desarrollo y el soporte de Godot, responder dudas, enviar informes de fallo...
 
 Objetivos a medio plazo:
  * Generar un cilindro de cuadrados.

@@ -79,6 +79,9 @@ Objetivos para el 18 de febrero de 2023:
  * Diseñar un plugin para Godot, con una idea por decidir en mente.
  * Colaborar en el desarrollo y el soporte de Godot, responder dudas, enviar informes de fallo...
 
+Objetivos para el 25 de febrero de 2023:
+ * Integrar Wyvershield en plugin_test_1
+
 Objetivos a medio plazo:
  * Generar un cilindro de cuadrados.
  * Diseñar las interacciones entre cuadrados.

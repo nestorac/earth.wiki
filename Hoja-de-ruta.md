@@ -83,7 +83,7 @@ Objetivos para el 25 de febrero de 2023:
  * Integrar Wyvershield en plugin_test_1
  * Revisar los objetivos antiguos y marcar los hechos con Ok y trasladar los pedientes
  * Agregar tareas pendientes a Trello
- * Integrar ChatGPT en juegos de Godot, p.ej., juegos de rol
+ * Integrar ChatGPT en juegos de Godot, p.ej., juegos de rol, mediante la interfaz de ChatGPT
 
 Objetivos a medio plazo:
  * Generar un cilindro de cuadrados.

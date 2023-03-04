@@ -70,6 +70,7 @@ Objetivos para el 4 de marzo de 2023:
  * Trastear un poco con el plugin de Inventario (Wyvern shield inventory)
  * Trastear con Godot 4.0
  * Traducir todo con ChatGPT
+ * Migrar el proyecto Plugin test 1 a Godot 4.0
 
 Objetivos pendientes:
 

@@ -72,7 +72,7 @@ Objetivos para el 4 de marzo de 2023:
  * Traducir todo con ChatGPT
  * Migrar el proyecto Plugin test 1 a Godot 4.0
 
-Objetivos para el 4 de marzo de 2023:
+Objetivos para el 11 de marzo de 2023:
  * Seguir migrando Plugin test 1 a Godot 4.0 con la ayuda de ChatGPT
 
 Objetivos pendientes:

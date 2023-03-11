@@ -75,6 +75,12 @@ Objetivos para el 4 de marzo de 2023:
 Objetivos para el 11 de marzo de 2023:
  * Seguir migrando Plugin test 1 a Godot 4.0 con la ayuda de ChatGPT
 
+Objetivos para el 18 de marzo de 2023:
+ * Terminar de migrar el proyecto de plugin test a Godot 4.
+
+Objetivos para abril de 2023:
+ * Comenzar a migrar el proyecto Earth a Godot 4.
+
 Objetivos pendientes:
 
  * Generar un pentágono en Godot

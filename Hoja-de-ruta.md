@@ -77,6 +77,7 @@ Objetivos para el 11 de marzo de 2023:
 
 Objetivos para el 18 de marzo de 2023:
  * Terminar de migrar el proyecto de plugin test a Godot 4.
+ * Revisar los [Issues de Godot](https://github.com/godotengine/godot/issues) en GitHub e intentar aportar.
 
 Objetivos para abril de 2023:
  * Comenzar a migrar el proyecto Earth a Godot 4.

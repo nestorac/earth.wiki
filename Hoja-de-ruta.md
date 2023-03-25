@@ -82,6 +82,9 @@ Objetivos para el 18 de marzo de 2023:
 Objetivos para abril de 2023:
  * Comenzar a migrar el proyecto Earth a Godot 4.
 
+Objetivos para el 1 de abril de 2023:
+ * Insertar animaciones de los caballeros en un RTS.
+
 Objetivos pendientes:
 
  * Generar un pentágono en Godot

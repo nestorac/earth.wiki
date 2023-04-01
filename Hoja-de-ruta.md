@@ -85,6 +85,9 @@ Objetivos para abril de 2023:
 Objetivos para el 1 de abril de 2023:
  * Insertar animaciones de los caballeros en un RTS.
 
+Objetivos para el 8 de abril de 2023:
+ * Hacer que el soldado se mueva hacia el punto seleccionado con el ratón, y no solo en esa dirección.
+
 Objetivos pendientes:
 
  * Generar un pentágono en Godot

@@ -88,6 +88,9 @@ Objetivos para el 1 de abril de 2023:
 Objetivos para el 8 de abril de 2023:
  * Hacer que el soldado se mueva hacia el punto seleccionado con el ratón, y no solo en esa dirección.
 
+Objetivos para el 22 de abril de 2023:
+ * Hacer que el guerrero rote y persiga correctamente el cuadrado objetivo marcado por el ratón, la segunda vez y posteriores. Incluyendo cuando se mantiene pulsado  y se mueve el ratón.
+
 Objetivos pendientes:
 
  * Generar un pentágono en Godot

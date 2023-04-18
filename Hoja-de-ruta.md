@@ -90,6 +90,7 @@ Objetivos para el 8 de abril de 2023:
 
 Objetivos para el 22 de abril de 2023:
  * Hacer que el guerrero rote y persiga correctamente el cuadrado objetivo marcado por el ratón, la segunda vez y posteriores. Incluyendo cuando se mantiene pulsado  y se mueve el ratón.
+ * Exportar el juego como Android y jugar en el móvil o en un emulador.
 
 Objetivos pendientes:
 
